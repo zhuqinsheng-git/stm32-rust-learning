@@ -1,0 +1,13 @@
+[package]
+name = "rtic_blinky"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rtic = { version = "2", features = ["thumbv7-backend"] }
+rtic-monotonics = { version = "2", features = ["cortex-m-systick"] }
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+stm32f1xx-hal = { version = "0.10", features = ["rt", "stm32f103", "medium"] }
+rtt-target = "0.4"
+panic-rtt-target = "0.2"
